@@ -1,0 +1,10 @@
+
+mkdir first-commit
+cd first-commit
+git init
+echo "hello base builders" > readme.txt
+git add readme.txt
+git commit -m "first commit for base task"
+git branch -M main
+git remote add origin https://github.com/你的帳號/first-commit.git
+git push -u origin main
